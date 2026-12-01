@@ -63,17 +63,19 @@ Software engineering student at **Codam (42 Amsterdam)**, working toward the RNC
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 26 November 2026
+From: 26 November 2026 - To: 30 November 2026
 
-Total Time: 2 hrs 31 mins
+Total Time: 3 hrs 2 mins
 
-Unknown    0 hrs 53 mins         >>>>>>>>>----------------   35.03 %
-Markdown   0 hrs 40 mins         >>>>>>>------------------   26.87 %
-Perl       0 hrs 31 mins         >>>>>--------------------   20.44 %
-C          0 hrs 13 mins         >>-----------------------   08.92 %
-Text       0 hrs 10 mins         >>-----------------------   06.95 %
-Makefile   0 hrs 3 mins          -------------------------   01.75 %
-Bash       0 hrs 0 mins          -------------------------   00.03 %
+C              1 hrs 18 mins         >>>>>>>>>>>--------------   42.52 %
+Unknown        0 hrs 42 mins         >>>>>>-------------------   22.91 %
+Makefile       0 hrs 24 mins         >>>----------------------   13.39 %
+Markdown       0 hrs 21 mins         >>>----------------------   11.44 %
+Actionscript   0 hrs 9 mins          >------------------------   05.13 %
+Javascript     0 hrs 4 mins          >------------------------   02.09 %
+Python         0 hrs 3 mins          -------------------------   01.37 %
+Text           0 hrs 2 mins          -------------------------   01.12 %
+Prolog         0 hrs 0 mins          -------------------------   00.02 %
 ```
 
 <!--END_SECTION:waka-->
