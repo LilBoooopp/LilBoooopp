@@ -63,11 +63,13 @@ Software engineering student at **Codam (42 Amsterdam)**, working toward the RNC
 <!--START_SECTION:waka-->
 
 ```txt
-From: 17 December 2026 - To: 24 December 2026
+From: 18 December 2026 - To: 18 December 2026
 
-Total Time: 0 hrs 0 mins
+Total Time: 0 hrs 3 mins
 
-No activity tracked
+Markdown   0 hrs 3 mins          >>>>>>>>>>>>>>>>>>>>>>>>>   100.00 %
+Ruby       0 hrs 0 mins          -------------------------   00.00 %
+Unknown    0 hrs 0 mins          -------------------------   00.00 %
 ```
 
 <!--END_SECTION:waka-->
